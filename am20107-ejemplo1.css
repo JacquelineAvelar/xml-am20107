@@ -1,0 +1,35 @@
+/* carnet-ejemplo1.css  AM20107 */
+
+/* Fondo general del fichero */
+fichero {
+  background-color: blue;
+}
+
+/* Cada ficha tendrá fondo rojo y se mostrará en bloque */
+ficha {
+  background-color: red;
+  display: block;
+  margin: 10px;
+  padding: 5px;
+  border: 1px solid black;
+}
+
+/* Nombre en blanco, se muestra en línea */
+nombre {
+  color: white;
+  font-weight: bold;
+  display: inline;
+}
+
+/* Apellido en amarillo, se muestra en línea */
+apellido {
+  color: yellow;
+  display: inline;
+}
+
+/* Dirección en amarillo, más grande, oculta por defecto */
+direccion {
+  color: yellow;
+  font-size: 1cm;
+  display: none;
+}

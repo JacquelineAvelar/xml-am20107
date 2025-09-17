@@ -1,0 +1,38 @@
+{
+    "@attributes": {
+        "nombre": "El Salvador",
+        "moneda": "Dólar estadounidense"
+    },
+    "departamento": [
+        {
+            "@attributes": {
+                "id": "1",
+                "nombre": "San Salvador",
+                "cod_area": "503"
+            },
+            "cabecera": "San Salvador",
+            "habitantes": "1,700,000",
+            "altura": "545 MSNM",
+            "area": "886 km²",
+            "idiomas": {
+                "oficial": "Español",
+                "segundo": "Inglés"
+            }
+        },
+        {
+            "@attributes": {
+                "id": "2",
+                "nombre": "La Libertad",
+                "cod_area": "503"
+            },
+            "cabecera": "Santa Tecla",
+            "habitantes": "660,000",
+            "altura": "973 MSNM",
+            "area": "1,653 km²",
+            "idiomas": {
+                "oficial": "Español",
+                "autoctono": "Náhuat"
+            }
+        }
+    ]
+}

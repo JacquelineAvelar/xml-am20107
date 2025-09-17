@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?xml-stylesheet type="text/css" href="am20107-ejercicio2a.css"?>
+<!-- carnet-ejercicio2a.xml AM20107 -->
+
+<pais nombre="El Salvador" moneda="Dólar estadounidense">
+    <!-- Link de regreso -->
+    <volver href="index.html">Volver a index</volver>
+    <departamento id="1" nombre="San Salvador" cod_area="503">
+        <cabecera>San Salvador</cabecera>
+        <habitantes>1,700,000</habitantes>
+        <altura>545 MSNM</altura>
+        <area>886 km²</area>
+        <idiomas>
+            <oficial>Español</oficial>
+            <segundo>Inglés</segundo>
+        </idiomas>
+    </departamento>
+
+    <departamento id="2" nombre="La Libertad" cod_area="503">
+        <cabecera>Santa Tecla</cabecera>
+        <habitantes>660,000</habitantes>
+        <altura>973 MSNM</altura>
+        <area>1,653 km²</area>
+        <idiomas>
+            <oficial>Español</oficial>
+            <autoctono>Náhuat</autoctono>
+        </idiomas>
+    </departamento>
+</pais>

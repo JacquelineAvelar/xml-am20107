@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?xml-stylesheet type="text/css" href="am20107-ejercicio1b.css"?>
+<!-- carnet-ejercicio1b.xml AM20107 -->
+
+<fichero>
+    <!-- Link de regreso -->
+    <volver href="index.html">Volver a index</volver>
+    <ficha id="1" fechaingreso="1/11/2012">
+        <nombre>Antonio</nombre>
+        <apellido>Barbero</apellido>
+        <direccion>Calle de Los Andes, 45</direccion>
+    </ficha>
+
+    <ficha id="2" fechaingreso="16/09/2025" telefono="7890-1234" email="jacqueline@example.com" website="http://www.jacqueline.com">
+        <nombre>Jacqueline</nombre>
+        <apellido>Rodríguez</apellido>
+        <direccion>San Salvador</direccion>
+    </ficha>
+
+    <ficha id="3" fechaingreso="16/09/2025" telefono="7654-9876" email="maria@example.com" website="http://www.maria.com">
+        <nombre>María</nombre>
+        <apellido>López</apellido>
+        <direccion>Santa Tecla</direccion>
+        <documentacion dui="01234567-8" isss="987654321" afp="123456789"></documentacion>
+    </ficha>
+</fichero>

@@ -1,0 +1,31 @@
+/* am20107-ejercicio1a.css */
+fichero {
+  background-color: lightblue;
+  display: block;
+  padding: 15px;
+}
+
+ficha {
+  background-color: lightgray;
+  margin: 10px;
+  padding: 10px;
+  border: 1px solid black;
+  display: block;
+}
+
+nombre {
+  color: blue;
+  font-weight: bold;
+  display: inline;
+}
+
+apellido {
+  color: darkred;
+  font-style: italic;
+  display: inline;
+}
+
+direccion {
+  color: green;
+  display: block;
+}

@@ -1,0 +1,40 @@
+/* am20107-ejemplo2.css */
+
+/* País: fondo celeste */
+pais {
+  background-color: lightblue;
+  padding: 15px;
+  display: block;
+  border: 2px solid navy;
+}
+
+/* Departamento: fondo gris */
+departamento {
+  background-color: lightgray;
+  margin: 10px;
+  padding: 10px;
+  border: 1px solid black;
+  display: block;
+}
+
+/* Cabecera en azul fuerte y negrita */
+cabecera {
+  color: darkblue;
+  font-weight: bold;
+  font-size: 18px;
+  display: block;
+}
+
+/* Habitantes en verde */
+habitantes {
+  color: green;
+  font-style: italic;
+  display: block;
+}
+
+/* Altura en rojo */
+altura {
+  color: red;
+  font-size: 16px;
+  display: block;
+}

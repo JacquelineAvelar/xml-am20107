@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?xml-stylesheet type="text/css" href="am20107-ejercicio2b.css"?>
+<!-- carnet-ejercicio2b.xml AM20107 -->
+
+<!-- Cambios de estructura:
+ - A nivel de país agrego el código telefónico y la(s) moneda(s) como atributos.
+ - En el Dpto 1 paso varias cosas a ATRIBUTOS (cabecera, habitantes, área, altura).
+ - En el Dpto 2 dejo esos mismos datos como ELEMENTOS (como en 2a).
+ - En el Dpto 3 mezclo: uso atributos y agrego coordenadas como subelemento con atributos.
+-->
+
+<pais nombre="El Salvador" moneda="USD" codigo_pais="503">
+  <!-- Link de regreso -->
+    <volver href="index.html">Volver a index</volver>
+  <!-- Departamento 1: mayoría en atributos -->
+  <departamento
+      id="1"
+      nombre="San Salvador"
+      cabecera="San Salvador"
+      habitantes="1700000"
+      area="886"
+      unidad_area="km2"
+      altura="545"
+      unidad_altura="MSNM">
+    <idiomas>
+      <oficial>Español</oficial>
+      <segundo>Inglés</segundo>
+    </idiomas>
+  </departamento>
+
+  <!-- Departamento 2: mayoría en elementos -->
+  <departamento id="2" nombre="La Libertad">
+    <cabecera>Santa Tecla</cabecera>
+    <habitantes>660000</habitantes>
+    <area unidad="km2">1653</area>
+    <altura unidad="MSNM">973</altura>
+    <idiomas>
+      <oficial>Español</oficial>
+      <autoctono>Náhuat</autoctono>
+    </idiomas>
+    <cod_area>503</cod_area>
+  </departamento>
+
+  <!-- Departamento 3: mixto + coordenadas -->
+  <departamento id="3" nombre="Ahuachapán" cabecera="Ahuachapán" cod_area="503">
+    <habitantes>333000</habitantes>
+    <area unidad="km2">1240</area>
+    <altura unidad="MSNM">785</altura>
+    <coordenadas lat="13.921" lon="-89.845"/>
+    <idiomas>
+      <oficial>Español</oficial>
+    </idiomas>
+  </departamento>
+</pais>

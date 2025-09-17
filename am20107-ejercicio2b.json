@@ -1,0 +1,60 @@
+{
+    "@attributes": {
+        "nombre": "El Salvador",
+        "moneda": "USD",
+        "codigo_pais": "503"
+    },
+    "departamento": [
+        {
+            "@attributes": {
+                "id": "1",
+                "nombre": "San Salvador",
+                "cabecera": "San Salvador",
+                "habitantes": "1700000",
+                "area": "886",
+                "unidad_area": "km2",
+                "altura": "545",
+                "unidad_altura": "MSNM"
+            },
+            "idiomas": {
+                "oficial": "Español",
+                "segundo": "Inglés"
+            }
+        },
+        {
+            "@attributes": {
+                "id": "2",
+                "nombre": "La Libertad"
+            },
+            "cabecera": "Santa Tecla",
+            "habitantes": "660000",
+            "area": "1653",
+            "altura": "973",
+            "idiomas": {
+                "oficial": "Español",
+                "autoctono": "Náhuat"
+            },
+            "cod_area": "503"
+        },
+        {
+            "@attributes": {
+                "id": "3",
+                "nombre": "Ahuachapán",
+                "cabecera": "Ahuachapán",
+                "cod_area": "503"
+            },
+            "habitantes": "333000",
+            "area": "1240",
+            "altura": "785",
+            "coordenadas": {
+                "@attributes": {
+                    "lat": "13.921",
+                    "lon": "-89.845"
+                }
+            },
+            "idiomas": {
+                "oficial": "Español"
+            }
+        }
+    ]
+}

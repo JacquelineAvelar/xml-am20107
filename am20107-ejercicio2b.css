@@ -1,0 +1,37 @@
+/* am20107-ejercicio2b.css */
+pais {
+  background-color: #e6ffe6;
+  border: 2px solid green;
+  padding: 15px;
+  display: block;
+}
+
+departamento {
+  background-color: #fff0f5;
+  margin: 10px;
+  padding: 10px;
+  border: 1px solid pink;
+  display: block;
+}
+
+cabecera {
+  color: darkred;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+habitantes {
+  color: brown;
+  display: block;
+}
+
+altura {
+  color: darkblue;
+  display: block;
+}
+
+documentacion {
+  color: orange;
+  display: block;
+  font-style: italic;
+}
